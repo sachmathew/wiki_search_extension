@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "wiki search",
+  "description": "Adds a browser action icon to the toolbar. Click the button to open a pop-up which will show wikipedia/wiktionary search for whatevr you've highlighted.",
+  "version": "1.0",
+  "icons": {
+  },
+  "permissions": ["activeTab", "scripting"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "wiki_search@mozilla.org",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "action": {
+    "default_title": "wiki_search",
+    "default_popup": "index.html"
+  }
+}
